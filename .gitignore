@@ -1,0 +1,7 @@
+*.[o]
+*~
+hell/
+/static
+*.log
+!nj.log
+*.DS_Store
